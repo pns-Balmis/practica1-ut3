@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi portafolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+  <header>
+    <img src="../img/logo.png" alt="Logotipo" class="logo">
+      <h1>Mi portafolio</h1>
+  </header>
+  <main>
+  <aside class="columna-form">
+    <form action="#" method="post">
+      <label for="nombre">Nombre</label>
+      <input type="email" id="nombre" name="nombre" required autofocus
+             placeholder="Introduce tu dirección de correo electrónico">
+
+      <label for="telefono">Teléfono móvil</label>
+      <input type="tel" id="telefono" name="telefono"
+             pattern="[0-9]{9}" placeholder="600123456">
+
+      <label for="obs">Observaciones</label>
+      <textarea id="obs" name="obs" rows="4"></textarea>
+
+      <button type="submit" class="btn-enviar">Enviar mensaje</button>
+    </form>
+  </aside>
+
+  <div class="columna-central">
+    <nav>
+      <ul>
+        <li><a href="#">Sobre mí</a></li>
+        <li><a href="#">Estudios</a></li>
+        <li><a href="#">Portafolio</a></li>
+        <li><a href="#">Blog</a></li>
+      </ul>
+    </nav>
+    <div class="contenido">
+        <article class="card">
+  <h2>Sobre <span>mí</span></h2>
+
+  <div class="fila">
+    <p class="descripcion">Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
+    <ul class="datos">
+      <li><strong>Edad</strong> 20</li>
+      <li><strong>País</strong> España</li>
+      <li><strong>Dirección</strong> C/ Mayor 1, Alicante</li>
+      <li><strong>Correo</strong> tucorreo@ejemplo.es</li>
+      <li><strong>Teléfono</strong> 600 123 456</li>
+    </ul>
+  </div>
+
+  <h3>Lo que <span>hago</span></h3>
+  <div class="fila">
+    <div class="servicio">
+      <h4>Programación</h4>
+      <p>Texto descriptivo...</p>
+    </div>
+    <div class="servicio">
+      <h4>Formación</h4>
+      <p>Texto descriptivo...</p>
+    </div>
+  </div>
+</article>
+    </div>
+</div>
+</main>
+  <footer>
+    <p>Pablo Nicora · 1º DAW · 2026</p>
+  </footer>
+</body>
+</html>
